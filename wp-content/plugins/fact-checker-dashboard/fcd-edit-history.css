@@ -1,0 +1,129 @@
+/* Edit History Metabox Styles */
+.fcd-edit-history-container {
+    max-height: 400px;
+    overflow-y: auto;
+    margin: -10px;
+    padding: 10px;
+}
+
+.fcd-edit-history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.fcd-edit-history-item {
+    background: #f9f9f9;
+    border: 1px solid #e1e1e1;
+    border-radius: 6px;
+    padding: 15px;
+    transition: all 0.2s ease;
+}
+
+.fcd-edit-history-item:hover {
+    background: #f0f0f0;
+    border-color: #c3c4c7;
+}
+
+.fcd-edit-history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.fcd-edit-history-user {
+    font-weight: 600;
+    color: #2c3338;
+}
+
+.fcd-edit-history-date {
+    font-size: 12px;
+    color: #646970;
+}
+
+.fcd-edit-history-summary {
+    margin-bottom: 12px;
+    color: #3c434a;
+    font-style: italic;
+}
+
+.fcd-edit-history-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.fcd-edit-history-actions .button {
+    font-size: 12px;
+    padding: 4px 8px;
+    height: auto;
+    line-height: 1.4;
+}
+
+/* Modal Styles for History Details */
+.fcd-edit-history-modal {
+    max-width: 600px;
+}
+
+.fcd-history-details {
+    line-height: 1.6;
+}
+
+.fcd-history-details h4 {
+    margin: 15px 0 8px 0;
+    color: #2c3338;
+    font-size: 14px;
+}
+
+.fcd-history-title {
+    background: #f6f7f7;
+    padding: 10px;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.fcd-history-content {
+    background: #f6f7f7;
+    padding: 15px;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    max-height: 300px;
+    overflow-y: auto;
+    line-height: 1.6;
+}
+
+.fcd-history-content p {
+    margin: 0 0 10px 0;
+}
+
+.fcd-history-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Loading states */
+.fcd-edit-history-actions .button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Responsive design */
+@media screen and (max-width: 782px) {
+    .fcd-edit-history-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .fcd-edit-history-actions {
+        flex-direction: column;
+    }
+    
+    .fcd-edit-history-actions .button {
+        width: 100%;
+        text-align: center;
+    }
+}
